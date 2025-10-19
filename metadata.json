@@ -1,0 +1,5 @@
+{
+  "name": "IoT GPS Fleet Tracker",
+  "description": "A real-time dashboard for tracking and managing IoT-enabled GPS devices. Features include live map monitoring, device status, analytics, and an alerts system.",
+  "requestFramePermissions": []
+}
